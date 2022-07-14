@@ -34,13 +34,8 @@ is_a: PR:000059624 ! inner kinetochore subunit cnp20 (Schizosaccharomyces pombe)
 relationship: only_in_taxon NCBITaxon:4896 ! Schizosaccharomyces pombe
 ```
 
-* Add display name synonym
-
-e.g
-synonym: "Cnp20/UnPhos-CIM" EXACT PomBase_display_name [PomBase:curators]
+* Add display name synonym e.g. synonym: "Cnp20/UnPhos-CIM" EXACT PomBase_display_name [PomBase:curators]
 
 (This should be the most succinct label possible. This example assessed all P sites in the CIM domain)
 
-* Parent needs a stanza [relation] ID: ! name
-Minimally:
-is_a: PR:000000001 ! protein
+* Parent needs a stanza [relation] ID: ! name Minimally: is_a: PR:000000001 ! protein
