@@ -23,10 +23,12 @@ synonym: "UniProtKB:Q9HGK9, Ser-3/Thr-8/Ser-12/Ser-13/Ser-14/Thr-21/Ser-23/Thr-2
 ```
 
 No need to include relationship line or intersection_of (logical def):
-~is_a: PR:000059624 ! inner kinetochore subunit cnp20 (Schizosaccharomyces pombe)~
-~relationship: only_in_taxon NCBITaxon:4896 ! Schizosaccharomyces pombe~
+```
+is_a: PR:000059624 ! inner kinetochore subunit cnp20 (Schizosaccharomyces pombe)
+relationship: only_in_taxon NCBITaxon:4896 ! Schizosaccharomyces pombe
+```
 
-3 Add display name synonym
+3. Add display name synonym
 
 e.g
 synonym: "Cnp20/UnPhos-CIM" EXACT PomBase_display_name [PomBase:curators]
