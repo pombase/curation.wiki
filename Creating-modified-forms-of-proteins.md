@@ -14,8 +14,9 @@ For example active  form of cut12 is phosphorylated....
 https://github.com/PROconsortium/PRoteinOntology/issues
 (include systematic ID, UniProt accession, Protein label, PMID, and a description of the modification in your request)
 
-*  Once the term is created, copy the OBO stanza to
-pombe-embl/mini-ontologies/pombe_mini_PRO.obo
+*  Once the term is created, svn update pombe-embl
+
+* copy the OBO stanza to pombe-embl/mini-ontologies/pombe_mini_PRO.obo
 
 Example:
 ```
@@ -39,3 +40,5 @@ relationship: only_in_taxon NCBITaxon:4896 ! Schizosaccharomyces pombe
 The label should be as succinct label possible. This example assessed all P sites in the CIM domain/
 
 * Parent needs a stanza [relation] ID: ! name Minimally: is_a: PR:000000001 ! protein
+
+* svn check-in 
