@@ -1,23 +1,20 @@
 ### Modified forms of proteins are used in "active forms" for GO annotation (GAF column 17); or for modified forms acting as substrates in GO annotation extensions (GAF column 16)
 
 
-For example active  form of cut12 is unphosphorylated:
+For example active  form of cut12 is phosphorylated....
 
 <img width="1215" alt="Screenshot 2022-07-14 at 13 23 55" src="https://user-images.githubusercontent.com/7359272/178981719-c4d0295f-cd1b-4b30-89be-b7662501911f.png">
 
 
-or in "annotation extensions" to describe substrates, modified forms of histone H3 act as substrates for Clr4 methyltransferase (as both a reader and a writer of histone marks)
+.....or in "annotation extensions" to describe substrates, modified forms of histone H3 act as substrates for Clr4 methyltransferase (as both a reader and a writer of histone marks)
 
 <img width="1015" alt="Screenshot 2022-07-14 at 13 19 02" src="https://user-images.githubusercontent.com/7359272/178982045-c55afb5a-930e-4e72-bb6d-5e0f512396bf.png">
 
-
-
-
-1. request term from
+* request term from
 https://github.com/PROconsortium/PRoteinOntology/issues
 (include systematic ID, UniProt accession, Protein label, PMID, and a description of the modification in your request)
 
-2. Once the term is created, copy the OBO stanza to
+*  Once the term is created, copy the OBO stanza to
 pombe-embl/mini-ontologies/pombe_mini_PRO.obo
 
 Example:
@@ -37,13 +34,13 @@ is_a: PR:000059624 ! inner kinetochore subunit cnp20 (Schizosaccharomyces pombe)
 relationship: only_in_taxon NCBITaxon:4896 ! Schizosaccharomyces pombe
 ```
 
-3. Add display name synonym
+* Add display name synonym
 
 e.g
 synonym: "Cnp20/UnPhos-CIM" EXACT PomBase_display_name [PomBase:curators]
 
 (This should be the most succinct label possible. This example assessed all P sites in the CIM domain)
 
-4. Parent needs a stanza [relation] ID: ! name
+* Parent needs a stanza [relation] ID: ! name
 Minimally:
 is_a: PR:000000001 ! protein
