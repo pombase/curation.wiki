@@ -10,6 +10,8 @@ For example active  form of cut12 is phosphorylated....
 
 <img width="1015" alt="Screenshot 2022-07-14 at 13 19 02" src="https://user-images.githubusercontent.com/7359272/178982045-c55afb5a-930e-4e72-bb6d-5e0f512396bf.png">
 
+* Add a comment to your session to remind you where to add the requested term(s), especially if you need to use modified and unmodified forms
+
 * request term from
 https://github.com/PROconsortium/PRoteinOntology/issues
 (include systematic ID, UniProt accession, Protein label, PMID, and a description of the modification in your request)
@@ -42,3 +44,5 @@ The label should be as succinct label possible. This example assessed all P site
 * Parent needs a stanza [relation] ID: ! name Minimally: is_a: PR:000000001 ! protein
 
 * svn check-in 
+
+* GO back to the Canto session and add the  ID for the modified form
