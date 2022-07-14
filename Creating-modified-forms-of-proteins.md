@@ -1,6 +1,5 @@
 
-Modified forms of proteins are used in "active forms" for GO annotation (column 17)
-Or for modified forms acting as substrates in GO annotation extensions (column 17)
+Modified forms of proteins are used in "active forms" for GO annotation (column 17); or for modified forms acting as substrates in GO annotation extensions (column 17)
 
 ADD EXAMPLES
 
