@@ -1,7 +1,22 @@
 
 Modified forms of proteins are used in "active forms" for GO annotation (column 17); or for modified forms acting as substrates in GO annotation extensions (column 17)
 
-ADD EXAMPLES
+
+For example active (unphosphorylated form of cut12):
+
+<img width="1215" alt="Screenshot 2022-07-14 at 13 23 55" src="https://user-images.githubusercontent.com/7359272/178981719-c4d0295f-cd1b-4b30-89be-b7662501911f.png">
+
+or modified forms of hisotne h3 acting as substrates for clr4 methyltransferase (as both a reader and a write of histone marks)
+
+<img width="1015" alt="Screenshot 2022-07-14 at 13 19 02" src="https://user-images.githubusercontent.com/7359272/178982045-c55afb5a-930e-4e72-bb6d-5e0f512396bf.png">
+
+
+
+
+
+
+
+
 
 1. request term from
 https://github.com/PROconsortium/PRoteinOntology/issues
