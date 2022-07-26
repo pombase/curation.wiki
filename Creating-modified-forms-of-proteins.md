@@ -29,6 +29,7 @@ def: "An inner kinetochore subunit cnp20 (Schizosaccharomyces pombe) that has no
 comment: Category=organism-modification. Requested by=PomBase.
 synonym: "Spom-cnp20/UnPhos:1" EXACT PRO-short-label [PRO:DNx]
 synonym: "UniProtKB:Q9HGK9, Ser-3/Thr-8/Ser-12/Ser-13/Ser-14/Thr-21/Ser-23/Thr-29/Ser-31/Ser-33/Thr-36/Ser-39/Thr-43/Thr-45, PR:000026291" NARROW PRO-proteoform-std [PRO:DAN]
+property_value: pombase_gene_id SPCC74.03c
 ```
 
 No need to include relationship line or intersection_of (logical def):
