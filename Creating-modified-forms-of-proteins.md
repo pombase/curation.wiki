@@ -12,6 +12,8 @@ For example active  form of cut12 is phosphorylated....
 
 * Add a comment to your session to remind you where to add the requested term(s), especially if you need to use modified and unmodified forms
 
+* Check whether the modified form you need already exists here: https://lod.proconsortium.org/yasgui.html
+
 * request term from
 https://github.com/PROconsortium/PRoteinOntology/issues
 (include systematic ID, UniProt accession, Protein label, PMID, and a description of the modification in your request)
