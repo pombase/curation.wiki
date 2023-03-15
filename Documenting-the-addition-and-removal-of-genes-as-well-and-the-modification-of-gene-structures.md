@@ -1,0 +1,3 @@
+The changes to gene features and the list of new / deleted / merged genes is updated automatically from the contig files. However, it is possible to add references and comments to these additions / removals / changes that will be visible in the website.
+
+This is done in the [genome_changelog repository](https://github.com/pombase/genome_changelog) and is documented in the [repository wiki](https://github.com/pombase/genome_changelog/wiki/Adding-comments-and-references-to-gene-additions,-removals-or-changes).
