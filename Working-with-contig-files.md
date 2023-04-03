@@ -10,4 +10,14 @@
 
 qualifier full or partial
 
+```
 /controlled_curation="term=complementation, functionally complemented by S. cerevisiae STE20; qualifier=full;
+```
+
+Can also be used for negative annotation of complementation:
+
+```
+FT                   /controlled_curation="term=complementation, does not
+FT                   functionally complement S. cerevisiae CDC28;
+```
+
