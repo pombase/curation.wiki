@@ -17,6 +17,9 @@ For example active  form of cut12 is phosphorylated....
 or https://lod.proconsortium.org/yasgui.html#query=PREFIX rdf%3A %3Chttp%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%3E%0APREFIX rdfs%3A %3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX owl%3A %3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E  %0APREFIX PomBase%3A %3Chttp%3A%2F%2Fwww.pombase.org%2Fspombe%2Fresult%2F%3E%0APREFIX has_gene_template%3A %3Chttp%3A%2F%2Fpurl.obolibrary.org%2Fobo%2Fpr%23has_gene_template%3E%0APREFIX oboInOwl%3A %3Chttp%3A%2F%2Fwww.geneontology.org%2Fformats%2FoboInOwl%23%3E%0ASELECT DISTINCT %3FPRO_term %3FLabel%0AFROM %3Chttp%3A%2F%2Fpurl.obolibrary.org%2Fobo%2Fpr%3E%0AWHERE%0A%7B%0A   VALUES %3Fgn_id %7B PomBase%3ASPBC28F2.12 %7D%0A   %3FPRO_term rdfs%3AsubClassOf%2B %3Fr . %0A   %3Fr owl%3AonProperty has_gene_template%3A . %0A   %3Fr owl%3AsomeValuesFrom %3Fgn_id . %0A   %3FPRO_term rdfs%3Alabel %3F_Label .%0A   OPTIONAL %7B%0A     %3Fgn_id rdfs%3Alabel %3Fg%0A   %7D .%0A   bind(str(%3F_Label) as %3FLabel)%0A%7D%0AORDER BY ASC(%3F_PRO_short_label)%0A&endpoint=https%3A%2F%2Fsparql.proconsortium.org%2Fvirtuoso%2Fsparql&requestMethod=POST&tabTitle=Query&headers=%7B%7D&contentTypeConstruct=text%2Fturtle%2C*%2F*&contentTypeSelect=application%2Fsparql-results%2Bjson%2C*%2F*&q%3D0.9&q%3D0.9&outputFormat=table
 (here you need to edit the ID in the middle of the string to your gene of interest)
 
+or see the link in this ticket
+https://github.com/PROconsortium/PRoteinOntology/issues/316
+
 * request term from
 https://github.com/PROconsortium/PRoteinOntology/issues
 (include systematic ID, UniProt accession, Protein label, PMID, and a description of the modification in your request)
