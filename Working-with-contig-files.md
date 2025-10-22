@@ -35,9 +35,12 @@ Importantly, isoforms will need distinct systematic IDs, for example:
 /systematic_id="SPBC25D12.05.2" 
 ```
 
-This can be used to make annotations specific to one isoform, for example: 
+This can be used to make annotations specific to one isoform in Artemis, for example: 
 
 ```
 FT                   /controlled_curation="term=complementation, functionally complemented by S. cerevisiae RRM3; 
 FT                   cv=complementation; date=20080901; systematic_id=SPBC887.14c.1; qualifier=partial; db_xref=PMID:18725402"
 ```
+
+Isoform identifiers can also be used in GO annotations in Canto,
+ using the **transcript_isoform_id** extension 
