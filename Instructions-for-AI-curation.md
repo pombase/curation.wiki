@@ -1,6 +1,30 @@
+# Curating alleles
+## Allele names
+PomBase curators follow set allele naming conventions: 
+- Allele names start with the gene name. Fusion/chimeric proteins with a construct added in N-terminal are the only accepted exception to this rule.
+- The gene name must be followed by a hyphen "-", a delta symbol "Δ" (indicating a gene deletion), or an open bracket "(" (parentheses are used to indicate a specific interval in the gene sequence).
+The most common format for allele names is "gene name-allele", for example sty1-1. 
+
+## Variant types and descriptions
+Variant type | Example names | Description |
+-------------|--------------|-------------|
+Wild type | ase1+ | wild type
+Complete deletion | ase1Δ | deletion
+Disruption | pom1::ura4 | describe how the gene was disrupted
+Partial deletion | ase1(1-35), ase1Δ(114-120), ase1-P500* | specify the deleted region. Use the symbol * to indicate the insertion of a stop codon after a specific position
+Residue insertion | ase1-P114PVPAL | specify the position of the insertion and the residue(s) inserted
+Substitution | ase1-P114A,Q117A | specify which residue was changed, and what residue it was substituted for
+Unknown | ase1-35 | unknown
+Fusion or chimera | cnp1-tailswap | describe the variant construct
+
+Wild type alleles should only be used in combination with an altered expression. 
+For partial deletions, insertions and substitutions, the residues indicated can be in nucleotides or in aminoacids. 
+Partial deletions, insertions and substitutions can be combined in one variant. For example, one allele can contain both a deletion of a specific region and substitutions of some residues. 
+
+
 # General phenotype tips
 ## Phenotype vs. GO annotations
-GO annotations should always reflect a gene's direct involvement in, or regulatory role in, processes or functions. In contrast, phenotype annotations indicate that a mutation causes a change in a process, but may reflect indirect effects.
+GO annotations should always reflect a gene's direct involvement or regulatory role in a process or function. In contrast, phenotype annotations indicate that a mutation causes a change in a process, but may reflect indirect effects.
 
 Most commonly, more phenotypes than GO terms can be extracted from a paper. Sometimes, several phenotype annotations but no GO annotations can be made, because the experiments do not definitively resolve the exact process that the gene is directly involved in.
 
