@@ -20,6 +20,7 @@ Allow nonstandard prefixes only for fusion constructs | Fusion proteins may begi
 
 ## 3. Variant Types
 Each allele must be classified into one of the variant types listed below.
+
 Include clear sequence or positional information whenever possible.
 
 Variant Type | Syntax Example | Description and AI Parsing Rules
@@ -34,6 +35,37 @@ Substitution / Point Mutation | ase1-P114A or ase1-P114A,Q117A | Indicates res
 Unknown / Uncharacterized Variant | ase1-35 | Use when the molecular change is known to exist but its nature (e.g., substitution vs. deletion) is unclear.
 Fusion / Chimera | cnp1-tailswap | For alleles where sequences from different genes or constructs are fused or swapped. Name should describe the construct (e.g., “tailswap”, “GFP-tag”, “chimera”).
 
-</div></div>
+4. Combination Alleles
+Multiple variant types may be combined in a single allele when appropriate.
+
+- Examples:
+  - Deletion + substitution: ase1Δ(100–150),P200A
+  - Insertion + truncation: ase1-P500PVPAL*
+
+- When combining types:
+  - Keep modifications comma-separated.
+  - Maintain the gene name only once at the beginning.
+  - Preserve order of modification (5′ to 3′ if known).
+
+5. Additional Guidelines for AI Systems
+When automatically parsing or generating allele information:
+- Validate gene names against the PomBase gene list.
+- Normalize Greek symbols (e.g. Δ as “delta” in machine representations).
+- Recognize :: as a marker insertion operator.
+- Treat * as termination (stop codon).
+- Preserve original text case (PomBase conventions are case-sensitive).
+- If multiple interpretations exist (e.g., range could be aa or nt), flag for curator review.
+
+## 6. Example Summary Table
+
+Gene | Allele | Variant Type | Notes
+-- | -- | -- | --
+ase1 | ase1Δ | Complete deletion | Entire ORF removed.
+ase1 | ase1(1–35) | Partial deletion | First 35 amino acids deleted.
+ase1 | ase1-P114A | Substitution | Proline 114 replaced by Alanine.
+ase1 | ase1-P114PVPAL | Insertion | Insertion of “PVPAL” after Proline 114.
+pom1 | pom1::ura4 | Disruption | Insertion of ura4 marker into gene.
+ase1 | ase1-P500* | Truncation | Stop codon introduced at position 500.
+cnp1 | cnp1-tailswap | Fusion / chimera | Construct swapping tails with another gene.
 
 </div></div>
