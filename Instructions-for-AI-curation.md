@@ -22,6 +22,17 @@ For partial deletions, insertions and substitutions, the residues indicated can 
 Partial deletions, insertions and substitutions can be combined in one variant. For example, one allele can contain both a deletion of a specific region and substitutions of some residues. 
 
 
+# Curating phenotypes 
+
+PomBase curators associate specific alleles to terms from the FYPO ontology  describing the phenotypes observed in a specific mutant.
+Annotation extension: this field appears once you have selected a phenotype term. Always click the Add button to see if you can specify:
+Penetrance: proportion of cells in the population that show the phenotype, can be a qualitative value or a percentage.
+Severity: qualitative value to capture the strength of the phenotype. This is specially useful when several mutants show the same phenotype with different strength (e.g. cells being elongated).
+Others: certain terms allow for other extensions. In general they are self-explaining, but here some important clarifications:
+Other extensions
+Evidence code: the type of experiment where the phenotype was observed.
+Conditions: Conditions are aspects of the experimental setup that are independent of what cells, strain, organism, etc. are used. Type and select from the autocomplete options. Several conditions can be added, and capture the medium or temperature used, presence of chemicals, agar plates or liquid culture, etc.
+Comment: it's very useful for us if you indicate the figure or table where this phenotype comes from.
 # General phenotype tips
 ## Phenotype vs. GO annotations
 GO annotations should always reflect a gene's direct involvement or regulatory role in a process or function. In contrast, phenotype annotations indicate that a mutation causes a change in a process, but may reflect indirect effects.
