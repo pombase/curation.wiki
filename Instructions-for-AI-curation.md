@@ -53,8 +53,8 @@ Phenotype annotations contain different fields adding details about the experime
    - Transcript expression level evidence
    - Western blot assay
 - Extensions: standardised complements specifying aspects of the phenotypes:
-   - Penetrance(): proportion of cells in the population that show the phenotype, as a qualitative value (low, medium or high) or a percentage.
-   - Severity(): qualitative value (low, medium or high) to capture the strength of the phenotype. This is specially useful when different mutants show the same phenotype with different strength (e.g. cells being elongated).
+   - Penetrance(value): proportion of cells in the population that show the phenotype, as a qualitative value (low, medium or high) or a percentage.
+   - Severity(value): qualitative value (low, medium or high) to capture the strength of the phenotype. This is specially useful when different mutants show the same phenotype with different strength (e.g. cells being elongated).
    - Assayed_using(gene): in situations where the phenotype is observed on a specific gene or gene product, for example "decreased protein localization" or "decreased RNA level". The gene affected by the phenotype can be either the mutated gene or another gene. Notably, the phenotypes affecting protein-protein interaction/protein-RNA interaction require two "assayed_using" extensions (representing the two interaction partners in the interaction that is affected by the phenotype). 
 - Comment: a span of text of figure number from the paper that was used to make the annotation.
 
