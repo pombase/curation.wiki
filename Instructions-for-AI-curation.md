@@ -26,7 +26,9 @@ Partial deletions, insertions and substitutions can be combined in one variant. 
 
 PomBase curators associate mutant alleles to terms from the FYPO ontology that describe the phenotypes observed in these mutants.
 All phenotype annotations must be supported by experimental evidence.
+
 An important aspect of ontology-based curation is to annotate to the most specific (closest to the end of its branch in the ontology) term that is supported by the evidence. 
+
 Phenotype annotations contain different fields adding details about the experimental setting and the phenotype:  
 - Conditions: Aspects of the experimental setup that are independent of what cells, strain or organism are used. Several conditions can be added to capture the medium and temperature in which the experiment was performed, presence of chemicals, agar plates or liquid culture...
 - Evidence: the type of experiment used to observe the phenotype. One of the following:
@@ -61,10 +63,12 @@ Phenotype annotations contain different fields adding details about the experime
 
 ###  Phenotype categories
 Phenotypes may be observed at the level of a cell or its parts (e.g. "elongated cell", "abnormal cytokinesis", "abnormal microtubule cytoskeleton morphology"), or at a population level (e.g. "flocculating cells"). In particular, note that viability can be described at either the cell or population level, or both (also see below). 
+
 Phenotypes affecting binding or enzymatic activities, such as cases where a mutation decreases an enzymatic activity, can also be annotated. 
 
 ### Normal phenotypes
-A mutant may be assayed for a phenotype but appear identical to wild-type cells in the assay. One or more of the "normal phenotype" terms, which are defined as having no observable difference from wild type under the given conditions, can be used to annotate these mutants. 
+A mutant may be assayed for a phenotype but appear identical to wild-type cells in the assay. One or more of the "normal phenotype" terms, which are defined as having no observable difference from wild type under the given conditions, can be used to annotate these mutants.
+ 
 A mutant may show a normal phenotype in one aspect, but abnormal phenotypes in others (for example, cells may grow at a normal rate, but have an abnormal morphology). It is not necessary to annotate all respects in which a mutant cell is normal, only those that are unexpected or otherwise interesting.
 
 ## Specific phenotype tips
@@ -74,15 +78,17 @@ Most experiments that measure "growth" observe a population of cells, such as a 
 
 ### Cellular structures vs. processes affecting cellular structures
 FYPO includes many pairs of terms that refer to the same cellular or subcellular structure, where one describes the structure (as normal, abnormal, etc.) and the other describes a process affecting the structure.
+
 Use the process phenotype term to annotate phenotypes observed in experiments in which the assay can monitor the process as it occurs (e.g. movies, kymographs, a reconstituted system, or even a sufficiently detailed series of still pictures). Otherwise, use the structure or morphology phenotype terms (e.g. when you have only one or a few still pictures).
 
 ### Translation vs. protein level
 The level of a protein depends of both its expression (translation) and its degradation.
-Typically, assays used to observe protein levels, such as western blots, measure the levels of proteins at a steady state, and do not allow to distinguish translational effects and protein degradation. If these cannot be distinguished between then the correct terms to use are "increased/decreased/normal protein level". Only use the "translation" or "protein degradation"-specific terms if the assay is specific enough to observe phenotypes affecting translation or degradation.
+
+Typically, assays used to observe protein levels, such as western blots, measure the levels of proteins at a steady state, and do not allow to distinguish translational effects and protein degradation. If these cannot be distinguished between then the correct terms to use are "increased/decreased/normal protein level". Only use the "translation" or "protein degradation"-specific terms if the assay is specific enough to observe phenotypes affecting translation or protein degradation.
 
 ### Transcription vs. RNA level
 The level of an RNA depends of both its expression (transcription) and its degradation.
-Typically, assays used to observe protein levels, such as western blots, measure the levels of proteins at a steady state, and do not allow distinction between translational effects and protein degradation. If these cannot be distinguished between then the correct terms to use are "increased/decreased/normal protein level". Only use the "translation" or "protein degradation"-specific terms if the assay is specific enough to observe phenotypes affecting translation or protein degradation.
+
 Typically, assays used to observe RNA levels, such as northern blots, measure the levels of RNAs  at a steady state, and do not allow distinction between transcriptional effects and RNA degradation. If these cannot be distinguished between then the correct terms to use are "increased/decreased/normal RNA level". Only use the "transcription" or "RNA degradation"-specific terms if the assay is specific enough to observe phenotypes affecting transcription or RNA degradation.
 
 # GO curation
