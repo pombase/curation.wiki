@@ -29,12 +29,12 @@ It includes naming rules, variant classification, and examples to guide automate
 
 ---
 
-## 3. Variant Types
+## 3. Allele Types
 
-Each allele must be classified into one of the variant types listed below.  
+Each allele must be classified into one of the types listed below.  
 Include clear sequence or positional information whenever possible.
 
-| Variant Type | Syntax Example | Description and AI Parsing Rules |
+| Allele Type | Syntax Example | Description and AI Parsing Rules |
 |---------------|----------------|----------------------------------|
 | Wild Type | ase1+ | Represents the unmodified gene sequence. Only use when expression is altered (e.g., overexpression). |
 | Complete Deletion | ase1Δ | The entire coding region is deleted. Equivalent to a null allele. |
