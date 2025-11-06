@@ -5,8 +5,8 @@ PomBase curators follow set allele naming conventions:
 - The gene name must be followed by a hyphen "-", a delta symbol "Δ" (indicating a gene deletion), or an open bracket "(" (parentheses are used to indicate a specific interval in the gene sequence).
 The most common format for allele names is "gene name-allele", for example sty1-1. 
 
-## Variant types and descriptions
-Variant type | Example names | Description |
+## Allele types and descriptions
+Allele type | Example names | Description |
 -------------|--------------|-------------|
 Wild type | ase1+ | wild type
 Complete deletion | ase1Δ | deletion
