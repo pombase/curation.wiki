@@ -82,6 +82,12 @@ A mutant may be assayed for a phenotype but appear identical to wild-type cells 
  
 A mutant may show a normal phenotype in one aspect, but abnormal phenotypes in others (for example, cells may grow at a normal rate, but have an abnormal morphology). It is not necessary to annotate all respects in which a mutant cell is normal, only those that are unexpected or otherwise interesting.
 
+### Phenotype vs. GO annotations
+GO annotations should always reflect a gene's direct involvement or regulatory role in a process or function. In contrast, phenotype annotations indicate that a mutation causes a change in a process, but may reflect indirect effects.
+
+Most commonly, more phenotypes than GO terms can be extracted from a paper. Sometimes, several phenotype annotations but no GO annotations can be made, because the experiments do not definitively resolve the exact process that the gene is directly involved in.
+
+
 ## Specific phenotype tips
 
 ### Cell growth vs. cell population growth
@@ -102,9 +108,4 @@ The level of an RNA depends of both its expression (transcription) and its degra
 
 Typically, assays used to observe RNA levels, such as northern blots, measure the levels of RNAs  at a steady state, and do not allow distinction between transcriptional effects and RNA degradation. If these cannot be distinguished between then the correct terms to use are "increased/decreased/normal RNA level". Only use the "transcription" or "RNA degradation"-specific terms if the assay is specific enough to observe phenotypes affecting transcription or RNA degradation.
 
-# GO curation
-## Phenotype vs. GO annotations
-GO annotations should always reflect a gene's direct involvement or regulatory role in a process or function. In contrast, phenotype annotations indicate that a mutation causes a change in a process, but may reflect indirect effects.
-
-Most commonly, more phenotypes than GO terms can be extracted from a paper. Sometimes, several phenotype annotations but no GO annotations can be made, because the experiments do not definitively resolve the exact process that the gene is directly involved in.
 
