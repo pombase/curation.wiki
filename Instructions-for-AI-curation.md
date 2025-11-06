@@ -21,6 +21,17 @@ Wild type alleles should only be used in combination with an altered expression.
 For partial deletions, insertions and substitutions, the residues indicated can be in nucleotides or in aminoacids. 
 Partial deletions, insertions and substitutions can be combined in one variant. For example, one allele can contain both a deletion of a specific region and substitutions of some residues. 
 
+## Additional Guidelines for AI Systems
+
+When automatically parsing or generating allele information:
+
+- Validate gene names against the PomBase gene list.
+- Normalize Greek symbols (e.g. Δ as “delta” in machine representations).
+- Recognize '::' as a marker insertion operator.
+- Treat '*' as termination (stop codon).
+- Preserve original text case (PomBase conventions are case-sensitive).
+- If multiple interpretations exist (e.g., range could be aa or nt), flag for curator review.
+
 
 # Curating phenotypes 
 
