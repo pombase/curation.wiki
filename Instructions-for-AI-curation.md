@@ -6,14 +6,14 @@ PomBase curators follow set allele naming conventions:
 The most common format for allele names is "gene name-allele", for example sty1-1. 
 
 ## Allele types and descriptions
-Allele type | Example names | Description |
+Allele type | Example names | Standardised allele description |
 -------------|--------------|-------------|
 Wild type | ase1+ | wild type
 Complete deletion | ase1Δ | deletion
 Disruption | pom1::ura4 | describe how the gene was disrupted
-Partial deletion | ase1(1-35), ase1Δ(114-120), ase1-P500* | specify the deleted region. Use the symbol * to indicate the insertion of a stop codon after a specific position
-Residue insertion | ase1-P114PVPAL | specify the position of the insertion and the residue(s) inserted
-Substitution | ase1-P114A,Q117A | specify which residue was changed, and what residue it was substituted for
+Partial deletion | ase1(1-35), ase1Δ(114-120), ase1-P500* | specify the deleted region. Use brackets () to indicate an interval of residues. Use the symbol '*' to indicate the insertion of a stop codon after a specific position
+Residue insertion | ase1-P114PVPAL | specify the position of the insertion and the residue(s) inserted, in the format [last residue before insertion][position][last residue before insertion + residues inserted]
+Substitution | ase1-P114A,Q117A | specify which residue was changed, and what residue it was substituted for, in the format [previous residue][position][new residue]
 Unknown | ase1-35 | unknown
 Fusion or chimera | cnp1-tailswap | describe the variant construct
 
