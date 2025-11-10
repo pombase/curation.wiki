@@ -24,7 +24,7 @@ Examples:
 - Chemical treatments (e.g. HU, caffeine)
 - Environment (agar plate, liquid culture)
 
-### b. Evidence Type
+### b. Experiment Type
 Specify the experimental method used to observe the phenotype, choosing one of these:
 - Cell growth assay
 - Chromatin immunoprecipitation experiment
