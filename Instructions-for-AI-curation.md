@@ -41,8 +41,8 @@ All phenotype annotations must be supported by experimental evidence.
 An important aspect of ontology-based curation is to annotate to the most specific (closest to the end of its branch in the ontology) term that is supported by the evidence. 
 
 Phenotype annotations contain different fields adding details about the experimental setting and the phenotype:  
-- Conditions: Aspects of the experimental setup that are independent of what cells, strain or organism are used. Several conditions can be added to capture the medium and temperature in which the experiment was performed, presence of chemicals, agar plates or liquid culture...
-- Evidence: the type of experiment used to observe the phenotype. One of the following:
+- Experimental Conditions: Aspects of the experimental setup that are independent of what cells, strain or organism are used. Several conditions can be added to capture the medium and temperature in which the experiment was performed, presence of chemicals, agar plates or liquid culture...
+- Experiment type: the type of experiment used to observe the phenotype. One of the following:
    - Cell growth assay
    - Chromatin immunoprecipitation experiment
    - Chromatography evidence
