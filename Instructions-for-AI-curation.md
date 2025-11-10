@@ -80,8 +80,6 @@ Phenotypes affecting binding or enzymatic activities, such as cases where a muta
 ### Normal phenotypes
 A mutant may be assayed for a phenotype but appear identical to wild-type cells in the assay. One or more of the "normal phenotype" terms, which are defined as having no observable difference from wild type under the given conditions, can be used to annotate these mutants.
  
-A mutant may show a normal phenotype in one aspect, but abnormal phenotypes in others (for example, cells may grow at a normal rate, but have an abnormal morphology). It is not necessary to annotate all respects in which a mutant cell is normal, only those that are unexpected or otherwise interesting.
-
 ### Phenotype vs. GO annotations
 GO annotations should always reflect a gene's direct involvement or regulatory role in a process or function. In contrast, phenotype annotations indicate that a mutation causes a change in a process, but may reflect indirect effects.
 
