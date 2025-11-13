@@ -78,7 +78,8 @@ Phenotypes may be observed at the level of a cell or its parts (e.g. "elongated 
 Phenotypes affecting binding or enzymatic activities, such as cases where a mutation decreases an enzymatic activity, can also be annotated. 
 
 ### Normal phenotypes
-A mutant may be assayed for a phenotype but appear identical to wild-type cells in the assay. One or more of the "normal phenotype" terms, which are defined as having no observable difference from wild type under the given conditions, can be used to annotate these mutants.
+"normal phenotype" terms are used to describe cases where an allele shows no specific phenotype / appears identical to wild-type cells in the assay. For example, if a cell growth assay shows that an allele causes no population growth phenotype (its growth is indistinguishable from wild type cells), that allele will be annotated to the term "normal vegetative cell population growth". 
+One or more of the "normal phenotype" terms, which are all defined as having no observable difference from wild type cells under the given conditions, should be used to annotate these mutants.
  
 ### Phenotype vs. GO annotations
 GO annotations should always reflect a gene's direct involvement or regulatory role in a process or function. In contrast, phenotype annotations indicate that a mutation causes a change in a process, but may reflect indirect effects.
