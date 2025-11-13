@@ -6,7 +6,7 @@ PomBase curators follow set allele naming conventions:
 The most common format for allele names is "gene name-allele", for example sty1-1. 
 
 ## Allele types and descriptions
-Allele type | Example names | Standardised allele description |
+Allele type | Example names | Standardised allele definition |
 -------------|--------------|-------------|
 Wild type | ase1+ | wild type
 Complete deletion | ase1Δ | deletion
