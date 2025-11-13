@@ -35,7 +35,7 @@ When automatically parsing or generating allele information:
 
 # Curating phenotypes 
 
-PomBase curators associate mutant alleles to terms from the FYPO ontology that describe the phenotypes observed in these mutants.
+PomBase curators associate mutant alleles to terms from the FYPO ontology (https://obofoundry.org/ontology/fypo.html) that describe the phenotypes observed in these mutants.
 All phenotype annotations must be supported by experimental evidence.
 
 An important aspect of ontology-based curation is to annotate to the most specific (closest to the end of its branch in the ontology) term that is supported by the evidence. 
