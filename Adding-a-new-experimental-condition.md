@@ -1,7 +1,7 @@
 Add a new term to the bottom of https://github.com/pombase/fypo/blob/master/fyeco.obo  
 'id' should be the next number after the latest entry.
 Definition and grouping term can be copied and adapted from a similar term.   
-The initials used must be the initials used in Protege.
+'created_by' must be the same initials you use in Protege.
 
 For example
 
